@@ -1,11 +1,3 @@
-:root{--bg:#0C0C0C;--ink:#F4F4F2;--muted:#A3A39C;--line:#2A2A2A;--card:#161616;--soft:#222;--accent:#E11D74;--accent-ink:#FFF;--top-bg:#0C0C0C;--banner-bg:#E11D74;--banner-ink:#FFF;--r:0;--gut:clamp(16px,4vw,40px);--f-body:"Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Sans","Noto Sans TC",system-ui,sans-serif}
-body.shop-mad{background:#0C0C0C;color:#F4F4F2}
-.shop-mad .hero{padding:48px 0 32px}
-.shop-mad h1{font-size:clamp(3rem,1.2rem + 8vw,7rem);font-weight:900;letter-spacing:-.05em;line-height:.85;text-transform:uppercase}
-.shop-mad .hero p{max-width:28rem;font-size:1.05rem}
-.shop-mad .svc-list{grid-template-columns:1fr;gap:0}
-.shop-mad .svc-list li{background:transparent;border:0;border-bottom:1px solid #2A2A2A;border-radius:0;font-size:1.6rem;font-weight:900;letter-spacing:.08em;padding:18px 0}
-.shop-mad .btn{border-radius:0}
-.shop-mad .slots .slot{border-radius:0}
-.shop-mad input,.shop-mad select,.shop-mad textarea{border-radius:0;background:#161616;color:#F4F4F2;border-color:#444}
-.sec-tight{padding-left:0;padding-right:0}
+:root{--bg:#0C0C0C;--ink:#F4F1EA;--muted:#A39C92;--line:#2A2A2A;--card:#161616;--soft:#1C1C1C;--accent:#E8D9C4;--accent-ink:#16110C;--top-bg:rgba(12,12,12,.92);--banner-bg:#E8D9C4;--banner-ink:#16110C;--r:10px;--gut:clamp(18px,4vw,48px);--f-body:"Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Sans","Noto Sans TC",system-ui,sans-serif}
+.shop-mad .hero h1{font-size:clamp(2.5rem,1.2rem + 3.8vw,4.2rem);font-weight:700;letter-spacing:.02em;line-height:1.28}
+.shop-mad .hero h1{text-transform:none;font-weight:800}
