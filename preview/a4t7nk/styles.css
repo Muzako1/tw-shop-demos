@@ -1,0 +1,9 @@
+:root{--bg:#F3EEE4;--ink:#1F2A36;--muted:#5B6570;--line:#D8D0C4;--card:#FFFBF5;--soft:#E7E0D4;--accent:#2C4A6E;--accent-ink:#F3EEE4;--top-bg:rgba(243,238,228,.94);--banner-bg:#2C4A6E;--banner-ink:#F3EEE4;--r:12px;--gut:clamp(18px,4vw,48px);--f-body:"Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Sans","Noto Sans TC",system-ui,sans-serif}
+body.shop-circle{background:#F3EEE4}
+.shop-circle .hero{padding:44px 0 28px;max-width:38rem}
+.shop-circle h1{font-size:clamp(2.2rem,1.2rem + 3.2vw,3.5rem);font-weight:800;letter-spacing:.04em;line-height:1.12}
+.shop-circle .hours{background:#FFFBF5;border-radius:12px;overflow:hidden;border:1px solid #D8D0C4}
+.shop-circle .hours th{width:7.5em;white-space:nowrap;color:#2C4A6E}
+.shop-circle .book-shell{background:#FFFBF5;border:1px solid #D8D0C4;border-radius:16px;padding:28px}
+
+.sec-tight{padding-left:0;padding-right:0}
