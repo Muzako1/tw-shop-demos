@@ -1,0 +1,9 @@
+:root{--bg:#F3F0EB;--ink:#2A2E28;--muted:#5E645C;--line:#D8D5CE;--card:#FFFcf8;--soft:#E6E4DC;--accent:#5B6B4A;--accent-ink:#F3F0EB;--top-bg:rgba(243,240,235,.94);--banner-bg:#5B6B4A;--banner-ink:#F3F0EB;--r:14px;--gut:clamp(18px,4vw,48px);--f-body:"Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Serif","Preview Sans","Noto Serif TC",serif}
+body.shop-lexie{background:#F3F0EB}
+.shop-lexie .hero{padding:48px 0 24px;max-width:36rem}
+.shop-lexie h1{font-size:clamp(2.2rem,1.3rem + 3vw,3.5rem);font-weight:600;letter-spacing:.05em;line-height:1.15}
+.shop-lexie .hours{background:#FFFcf8;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 #D8D5CE}
+.shop-lexie .hours th{width:7.5em;white-space:nowrap;color:#5B6B4A}
+.shop-lexie .book-shell{background:#FFFcf8;border:1px solid #D8D5CE;border-radius:18px;padding:28px}
+
+.sec-tight{padding-left:0;padding-right:0}
