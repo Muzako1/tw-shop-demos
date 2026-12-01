@@ -1,2 +1,347 @@
-:root{--bg:#EFE7DC;--ink:#1C1612;--muted:#6B5E53;--line:#D4C7B6;--card:#F7F1E8;--soft:#E4D5C5;--accent:#8C2F2B;--accent-ink:#F7F1E8;--top-bg:rgba(239,231,220,.95);--banner-bg:#1C1612;--banner-ink:#EFE7DC;--r:14px;--gut:clamp(18px,4vw,48px);--f-body:"Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Serif","Preview Sans","Noto Serif TC",serif}
-.shop-jj .hero h1{font-size:clamp(2.4rem,1.15rem + 3.4vw,4.1rem);font-weight:700;letter-spacing:.02em;line-height:1.28}
+@font-face{font-family:"JJ Newsreader";src:url(fonts/newsreader-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"JJ Newsreader";src:url(fonts/newsreader-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"JJ Serif";src:url(fonts/serif-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"JJ Serif";src:url(fonts/serif-700.woff2) format("woff2");font-weight:700;font-display:swap}
+
+body.shop-jj{
+  --paper:#F3EEE6;
+  --ink:#1C1512;
+  --mute:#6A5E55;
+  --line:#D8D0C5;
+  --wine:#7A2E2A;
+  --wine-soft:#E8D5D0;
+  --bg:var(--paper);
+  --ink-css:var(--ink);
+  --muted:var(--mute);
+  --line: #D8D0C5;
+  --card:var(--paper);
+  --soft:#EBE4DA;
+  --accent:var(--ink);
+  --accent-ink:var(--paper);
+  --top-bg:rgba(243,238,230,.88);
+  --banner-bg:var(--ink);
+  --banner-ink:var(--paper);
+  --r:0;
+  --gut:clamp(20px,5vw,72px);
+  --f-body:"Preview Sans","Noto Sans TC",system-ui,sans-serif;
+  --f-head:"JJ Serif","Preview Serif","Noto Serif TC",serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  background:var(--paper);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.8;
+  letter-spacing:.04em;
+}
+body.shop-jj a{text-decoration-thickness:1px;text-underline-offset:4px}
+body.shop-jj a:hover{color:var(--wine)}
+
+/* Banner: thin typographic strap */
+body.shop-jj .banner{
+  background:var(--ink);color:var(--paper);
+  font-size:11px;letter-spacing:.12em;line-height:1.6;
+  padding:8px var(--gut);text-align:center;
+}
+
+/* Header */
+body.shop-jj .top{
+  background:rgba(243,238,230,.72);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(18px) saturate(1.05);
+}
+body.shop-jj .top-in{
+  width:calc(100% - var(--gut)*2);
+  margin:0 auto;
+  min-height:68px;gap:32px;
+}
+body.shop-jj .mark{gap:0;flex-direction:column;align-items:flex-start}
+body.shop-jj .mark-badge{display:none}
+body.shop-jj .mark-zh{
+  font-family:"JJ Newsreader",Georgia,serif;
+  font-weight:600;font-size:1.05rem;letter-spacing:.18em;
+}
+body.shop-jj .mark-sub{
+  font-family:var(--f-body);font-size:10px;letter-spacing:.22em;
+  color:var(--mute);margin-top:2px;
+}
+body.shop-jj .nav a{
+  font-size:12px;letter-spacing:.16em;color:var(--ink);
+  padding:8px 6px;border-radius:0;background:none;min-height:44px;
+}
+body.shop-jj .nav a:hover{background:none;color:var(--wine)}
+body.shop-jj .nav-cta{
+  margin-left:18px;background:var(--ink)!important;color:var(--paper)!important;
+  padding:0 18px!important;min-height:40px!important;letter-spacing:.16em;font-size:11px!important;
+  font-weight:700;
+}
+body.shop-jj .nav-cta:hover{background:var(--wine)!important;color:var(--paper)!important}
+
+/* Buttons */
+body.shop-jj .btn{
+  border-radius:0;min-height:52px;padding:0 26px;
+  letter-spacing:.16em;font-size:12px;font-weight:700;
+  box-shadow:none;gap:10px;transition:background .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease);
+}
+body.shop-jj .btn svg{display:none}
+body.shop-jj .btn-main{background:var(--ink);color:var(--paper)}
+body.shop-jj .btn-main:hover{transform:none;filter:none;background:var(--wine);box-shadow:none}
+body.shop-jj .btn-ghost,
+body.shop-jj .btn-line{
+  background:transparent;color:var(--ink);
+  box-shadow:none;border-bottom:1px solid var(--ink);
+  border-radius:0;padding:0 2px;min-width:auto;
+}
+body.shop-jj .btn-line{background:transparent;color:var(--ink);box-shadow:none}
+body.shop-jj .btn-ghost:hover,
+body.shop-jj .btn-line:hover{transform:none;background:transparent;color:var(--wine);box-shadow:none;border-bottom-color:var(--wine)}
+body.shop-jj .actions{gap:22px;align-items:center}
+
+/* Hero */
+body.shop-jj .hero-band{padding:0;overflow:visible}
+body.shop-jj .hero-band::before,body.shop-jj .hero-band::after{display:none}
+body.shop-jj .hero{
+  display:grid;
+  grid-template-columns:minmax(280px,42vw) 1fr;
+  gap:0;align-items:stretch;
+  min-height:calc(100svh - 108px);
+  width:100%;padding:0;max-width:none;
+}
+body.shop-jj .hero-copy{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:clamp(28px,6vh,72px) var(--gut) clamp(36px,7vh,80px);
+  max-width:40rem;
+}
+body.shop-jj .eyebrow,
+body.shop-jj .hero-kicker{
+  display:block;font-size:11px;letter-spacing:.28em;
+  color:var(--mute);margin:0 0 18px;font-weight:700;
+}
+body.shop-jj .eyebrow::before{display:none}
+body.shop-jj .hero h1{
+  margin:0 0 .2em;line-height:1.15;
+  font-weight:500;
+}
+body.shop-jj .hero h1 .latin{
+  display:block;
+  font-family:"JJ Newsreader",Georgia,serif;
+  font-weight:600;
+  font-size:clamp(3.2rem,6.4vw,7.2rem);
+  letter-spacing:.06em;
+  line-height:1.02;
+  font-style:normal;
+}
+body.shop-jj .hero h1 .zh{
+  display:block;
+  font-family:"JJ Serif","Preview Serif",serif;
+  font-weight:500;
+  font-size:clamp(1.7rem,2.6vw,2.6rem);
+  letter-spacing:.32em;
+  line-height:1.35;
+  margin-top:.35em;
+  color:var(--wine);
+}
+body.shop-jj .tagline{
+  font-size:15px;line-height:1.9;letter-spacing:.06em;
+  max-width:26rem;margin:22px 0 22px;color:var(--ink);opacity:1;
+}
+body.shop-jj .hero-meta{margin:0 0 24px}
+body.shop-jj [data-open-now]{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:11px;letter-spacing:.2em;font-weight:700;
+  background:none;border:0;padding:0;color:var(--mute);
+}
+body.shop-jj [data-open-now].is-open{color:var(--ink)}
+body.shop-jj [data-open-now].is-closed{color:var(--mute)}
+body.shop-jj .pill-dot{
+  width:5px;height:5px;border-radius:0;background:currentColor;
+  box-shadow:none;animation:none;
+}
+body.shop-jj [data-open-now].is-open .pill-dot{background:var(--wine)}
+
+body.shop-jj .hero-visual{
+  margin:0;height:auto;min-height:100%;
+  background:var(--soft);
+}
+body.shop-jj .hero-visual img{
+  width:100%;height:100%;object-fit:cover;object-position:right center;
+  min-height:100%;
+}
+
+/* Sections */
+body.shop-jj .sec{padding:clamp(72px,12vh,140px) 0;background:var(--paper)}
+body.shop-jj .sec-alt{background:transparent;border:0;padding:0}
+body.shop-jj .wrap{width:calc(100% - var(--gut)*2);max-width:1120px}
+body.shop-jj .sec-head{margin-bottom:0}
+body.shop-jj .kicker,
+body.shop-jj .sec-index{
+  font-size:11px;letter-spacing:.28em;font-weight:700;color:var(--wine);
+  margin:0 0 16px;display:block;
+}
+body.shop-jj .sec h2{
+  font-family:"JJ Serif",serif;font-weight:500;
+  font-size:clamp(1.8rem,3vw,2.6rem);letter-spacing:.18em;
+  line-height:1.35;margin:0 0 1.2em;
+}
+body.shop-jj body.shop-jj .lead,body.shop-jj .fine,body.shop-jj .note{
+  font-size:13px;line-height:1.9;color:var(--mute);letter-spacing:.06em;
+}
+
+/* Services: typographic index, not cards */
+body.shop-jj .svc-list{
+  display:block;margin:0 0 2rem;padding:0;border-top:1px solid var(--ink);
+}
+body.shop-jj .svc-list li,
+body.shop-jj .svc-card{
+  display:block;background:none;border:0;border-bottom:1px solid var(--ink);
+  border-radius:0;min-height:0;padding:28px 0 26px;
+  font-family:"JJ Serif",serif;font-weight:500;
+  font-size:clamp(2.2rem,6.5vw,5rem);letter-spacing:.2em;line-height:1.3;
+  transition:color .45s var(--ease),padding .45s var(--ease);
+}
+body.shop-jj .svc-card:hover{transform:none;box-shadow:none;border-color:var(--ink);color:var(--wine);padding-left:12px}
+body.shop-jj .svc-ico,body.shop-jj .svc-price{display:none}
+body.shop-jj .svc-name{font:inherit;margin:0;letter-spacing:inherit}
+body.shop-jj .svc-list + .note,
+body.shop-jj .svc-list + p,
+body.shop-jj .hours + .note,
+body.shop-jj .hours + p{margin-top:1.4rem}
+
+/* Process line */
+body.shop-jj .process{
+  font-family:"JJ Serif",serif;font-size:clamp(1.2rem,2.4vw,1.8rem);
+  letter-spacing:.2em;line-height:1.6;margin:0 0 1rem;
+}
+body.shop-jj .process span{color:var(--wine);padding:0 .4em}
+
+/* Hours + visit */
+body.shop-jj .visit-grid{
+  grid-template-columns:1fr 1fr;gap:clamp(40px,8vw,120px);
+  align-items:start;
+}
+body.shop-jj .panel{
+  background:none;border:0;border-radius:0;padding:0;box-shadow:none;height:auto;
+}
+body.shop-jj .hours{font-size:15px}
+body.shop-jj .hours th,.hours td,
+body.shop-jj .hours th,body.shop-jj .hours td{
+  padding:16px 0;border-bottom:1px solid var(--line);
+}
+body.shop-jj .hours tr.is-today th,
+body.shop-jj .hours tr.is-today td{
+  background:transparent;box-shadow:none;color:var(--wine);
+}
+body.shop-jj .hours-status{margin:0 0 1.5rem}
+body.shop-jj .addr-fake{display:none}
+body.shop-jj .addr-block{gap:18px}
+body.shop-jj .addr-line{font-size:1.15rem;line-height:1.7;letter-spacing:.08em;font-family:"JJ Serif",serif}
+body.shop-jj .addr-line svg{display:none}
+
+/* QR */
+body.shop-jj .qr-grid{grid-template-columns:160px 1fr;gap:48px;align-items:center}
+body.shop-jj .qr-frame{
+  background:var(--paper);border:1px solid var(--ink);border-radius:0;
+  padding:10px;box-shadow:none;width:160px;
+}
+body.shop-jj .qr-copy h3,body.shop-jj .qr-copy h2{margin:0 0 .6em}
+
+/* FAQ: native details */
+body.shop-jj .faq{gap:0;border-top:1px solid var(--ink)}
+body.shop-jj .faq-item,
+body.shop-jj details.faq-item{
+  background:none;border:0;border-bottom:1px solid var(--ink);border-radius:0;
+}
+body.shop-jj .faq-item button,
+body.shop-jj details.faq-item summary{
+  font-family:"JJ Serif",serif;font-weight:500;font-size:1.15rem;
+  letter-spacing:.1em;line-height:1.45;padding:22px 0;list-style:none;
+  cursor:pointer;
+}
+body.shop-jj details.faq-item summary::-webkit-details-marker{display:none}
+body.shop-jj .faq-item .faq-body,
+body.shop-jj details.faq-item p{padding:0 0 22px;max-width:36rem;font-size:14px;line-height:1.9;color:var(--mute)}
+
+/* Forms / book */
+body.shop-jj .book-shell{
+  background:transparent;border:0;border-radius:0;box-shadow:none;
+  padding:clamp(24px,6vh,64px) 0;max-width:40rem;margin:0 auto;
+}
+body.shop-jj .book-shell h1{
+  font-family:"JJ Serif",serif;font-weight:500;line-height:1.35;
+  letter-spacing:.14em;font-size:clamp(1.8rem,3.5vw,2.8rem);
+  margin:0 0 .7em;
+}
+body.shop-jj .book-shell h1 + p{margin:0 0 2em;line-height:1.9;color:var(--mute)}
+body.shop-jj input,body.shop-jj select,body.shop-jj textarea{
+  border-radius:0;border-color:var(--line);background:var(--paper);
+  min-height:52px;
+}
+body.shop-jj input:focus,body.shop-jj select:focus,body.shop-jj textarea:focus{
+  border-color:var(--ink);box-shadow:none;
+}
+body.shop-jj .tabs button{border-radius:0;background:transparent;border-bottom:1px solid var(--line);padding:12px 18px}
+body.shop-jj .tabs button.is-on{background:transparent;color:var(--wine);border-bottom:2px solid var(--ink)}
+body.shop-jj .slot{border-radius:0}
+body.shop-jj .slot:has(input:checked){background:var(--ink);color:var(--paper);border-color:var(--ink)}
+body.shop-jj .quote-wrap{border:1px solid var(--ink);border-radius:0;background:transparent;padding:32px}
+body.shop-jj .done{background:var(--soft);border-radius:0;border-color:var(--line)}
+
+/* Footer + sticky */
+body.shop-jj .foot{
+  background:var(--paper);border-top:1px solid var(--ink);
+  padding:48px 0 120px;color:var(--mute);font-size:12px;letter-spacing:.08em;
+}
+body.shop-jj .foot strong{
+  display:block;font-family:"JJ Newsreader",Georgia,serif;
+  font-weight:600;color:var(--ink);letter-spacing:.2em;
+  font-size:1rem;margin-bottom:12px;
+}
+body.shop-jj .sticky{
+  background:rgba(243,238,230,.92);border-top:1px solid var(--ink);
+  backdrop-filter:blur(12px);padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));
+  left:0;right:0;bottom:0;width:100%;border-radius:0;box-shadow:none;
+}
+body.shop-jj .sticky .btn{flex:1;justify-content:center}
+body.shop-jj .sticky .btn-ghost{border:1px solid var(--ink);padding:0 16px}
+
+/* Reveal: never hide content. Soft entrance on the hero only. */
+body.shop-jj .reveal{opacity:1;transform:none}
+@keyframes jj-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+  body.shop-jj .hero-copy{animation:jj-rise 1s var(--ease) both}
+}
+
+@media (max-width:839px){
+  body.shop-jj .hero{
+    grid-template-columns:1fr;
+    min-height:0;
+  }
+  body.shop-jj .hero-visual{
+    order:-1;height:min(48vw,210px);min-height:168px;
+  }
+  body.shop-jj .hero-copy{padding:20px var(--gut) 20px;max-width:none}
+  body.shop-jj .hero h1 .latin{font-size:clamp(2.7rem,14vw,3.6rem);line-height:1.06}
+  body.shop-jj .hero h1 .zh{font-size:clamp(1.25rem,5vw,1.55rem);letter-spacing:.22em;line-height:1.4;margin-top:.25em}
+  body.shop-jj .hero-copy .tagline{margin:14px 0 14px;font-size:14px}
+  body.shop-jj .hero-copy .hero-meta{margin:0 0 14px}
+  body.shop-jj .hero-copy .hero-kicker{margin-bottom:12px}
+  body.shop-jj .visit-grid,body.shop-jj .qr-grid,body.shop-jj .steps{grid-template-columns:1fr;gap:48px}
+  body.shop-jj .qr-copy{order:-1}
+  body.shop-jj .nav{display:none}
+  body.shop-jj .sec{padding:64px 0}
+  body.shop-jj .actions{gap:16px 28px}
+  body.shop-jj .hero-copy .actions{display:grid;grid-template-columns:1fr 1fr;width:100%;align-items:center}
+  body.shop-jj .hero-copy .btn-main{grid-column:1/-1;width:100%}
+  body.shop-jj .hero-copy .btn-ghost,
+  body.shop-jj .hero-copy .btn-line{min-height:44px;justify-content:flex-start}
+  body.shop-jj .banner{padding:7px 16px;font-size:10px}
+  body.shop-jj .top-in{min-height:56px}
+  body.no-sticky.shop-jj main.sec{padding:28px 0 56px}
+  body.shop-jj .book-shell{padding:8px 0 32px}
+}
+
+@media (min-width:840px){
+  body.shop-jj .sticky{display:none}
+  body.shop-jj{padding-bottom:0}
+  body.shop-jj .foot{padding-bottom:56px}
+}
+
+body.shop-jj .addr-line a{display:inline-block;margin-top:.6em;letter-spacing:.14em;font-family:var(--f-body);font-size:12px;font-weight:700}
