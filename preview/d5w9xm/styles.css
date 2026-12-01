@@ -1,10 +1,2 @@
-:root{--bg:#12161C;--ink:#E8EDF2;--muted:#9AA3AD;--line:#2C343E;--card:#1A2028;--soft:#222A33;--accent:#D46A2A;--accent-ink:#1A1008;--top-bg:#10141A;--banner-bg:#D46A2A;--banner-ink:#1A1008;--r:10px;--gut:clamp(18px,4vw,40px);--f-body:"Preview Archivo","Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Archivo","Preview Sans","Noto Sans TC",system-ui,sans-serif}
-body.shop-moto{background:#12161C;color:#E8EDF2}
-.shop-moto .hero{display:grid;grid-template-columns:1.1fr .8fr;gap:40px;align-items:end;padding:28px 0 64px}
-.shop-moto h1{font-size:clamp(2.3rem,1.1rem + 3.8vw,4.1rem);line-height:.96;font-weight:800;letter-spacing:.02em;font-stretch:85%}
-.shop-moto .hero-card{background:#1A2028;border:1px solid #2C343E;padding:22px;border-radius:12px}
-.shop-moto .quote-wrap{background:#1A2028;border:1px dashed #6A4A32;padding:24px;border-radius:12px}
-.shop-moto .hours th{width:7.5em;white-space:nowrap}
-@media (max-width:839px){.shop-moto .hero{grid-template-columns:1fr}}
-
-.sec-tight{padding-left:0;padding-right:0}
+:root{--bg:#12161C;--ink:#E8EDF2;--muted:#9AA3AD;--line:#2C343E;--card:#1A2028;--soft:#222A33;--accent:#D46A2A;--accent-ink:#1A1008;--top-bg:rgba(16,20,26,.92);--banner-bg:#D46A2A;--banner-ink:#1A1008;--r:12px;--gut:clamp(18px,4vw,40px);--f-body:"Preview Archivo","Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Archivo","Preview Sans","Noto Sans TC",system-ui,sans-serif;--hero-pattern:repeating-linear-gradient(90deg,color-mix(in srgb,var(--accent) 14%,transparent) 0 1px,transparent 1px 18px)}
+.shop-moto .hero h1{font-size:clamp(2.25rem,1.15rem + 3.4vw,3.8rem);font-weight:700;letter-spacing:.02em;line-height:1.28}
