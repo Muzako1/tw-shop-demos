@@ -1,9 +1,2 @@
-:root{--bg:#F6F2EA;--ink:#24312F;--muted:#5C6A67;--line:#D9D3C7;--card:#FFFcf7;--soft:#E7EFEA;--accent:#2F6B5E;--accent-ink:#F6F2EA;--top-bg:rgba(246,242,234,.94);--banner-bg:#2F6B5E;--banner-ink:#F6F2EA;--r:14px;--gut:clamp(18px,4vw,48px);--f-body:"Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Serif","Preview Sans","Noto Serif TC",serif}
-body.shop-youyu{background:#F6F2EA}
-.shop-youyu .hero{padding:48px 0 24px;max-width:36rem}
-.shop-youyu h1{font-size:clamp(2.3rem,1.4rem + 3vw,3.6rem);font-weight:600;letter-spacing:.06em;line-height:1.15}
-.shop-youyu .hours{background:#FFFcf7;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 #D9D3C7}
-.shop-youyu .hours th{width:4.2em;color:#2F6B5E}
-.shop-youyu .book-shell{background:#FFFcf7;border:1px solid #D9D3C7;border-radius:18px;padding:28px}
-@media (max-width:839px){}
-.sec-tight{padding-left:0;padding-right:0}
+:root{--bg:#F6F2EA;--ink:#24312F;--muted:#5C6A67;--line:#D9D3C7;--card:#FFFcf7;--soft:#E7EFEA;--accent:#2F6B5E;--accent-ink:#F6F2EA;--top-bg:rgba(246,242,234,.94);--banner-bg:#2F6B5E;--banner-ink:#F6F2EA;--r:16px;--gut:clamp(18px,4vw,48px);--f-body:"Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Serif","Preview Sans","Noto Serif TC",serif}
+.shop-youyu .hero h1{font-size:clamp(2.25rem,1.3rem + 2.8vw,3.4rem);font-weight:700;letter-spacing:.02em;line-height:1.28}
