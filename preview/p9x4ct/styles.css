@@ -1,0 +1,9 @@
+:root{--bg:#EFE7DC;--ink:#1C1612;--muted:#6B5E53;--line:#D4C7B6;--card:#F7F1E8;--soft:#E4D5C5;--accent:#8C2F2B;--accent-ink:#F7F1E8;--top-bg:rgba(239,231,220,.95);--banner-bg:#1C1612;--banner-ink:#EFE7DC;--r:4px;--gut:clamp(18px,4vw,48px);--f-body:"Preview Sans","Noto Sans TC",system-ui,sans-serif;--f-head:"Preview Serif","Preview Sans","Noto Serif TC",serif}
+body.shop-jj{background:#EFE7DC}
+.shop-jj .hero{padding:56px 0 12px;border-bottom:1px solid #1C1612;margin-bottom:12px}
+.shop-jj h1{font-size:clamp(2.6rem,1rem + 5vw,5.2rem);font-weight:600;letter-spacing:-.03em;line-height:.95}
+.shop-jj .tagline{font-size:1.05rem;max-width:28rem}
+.shop-jj .svc-list li{background:transparent;border:0;border-top:1px solid #1C1612;border-radius:0;padding:16px 0;font-family:var(--f-head);font-size:1.4rem;font-weight:600}
+.shop-jj .book-shell{padding-top:8px}
+.shop-jj .slots .slot{border-radius:2px}
+.sec-tight{padding-left:0;padding-right:0}
